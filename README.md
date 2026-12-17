@@ -21,7 +21,7 @@ Velog 기술 기록을 선별하고 실제 구현 범위에 맞춰 재작성한 
 
 ## Version
 
-v1.2.0 · [변경 이력](CHANGELOG.md) · [콘텐츠 운영 정책](EDITORIAL_POLICY.md)
+v1.3.0 · [변경 이력](CHANGELOG.md) · [콘텐츠 운영 정책](EDITORIAL_POLICY.md)
 
 8개 공개 사례의 수행 범위를 작성자에게 확인했습니다. 원문 전체 대조 및 이미지 검수는 별도 진행 대상입니다.
 
@@ -32,3 +32,9 @@ v1.2.0 · [변경 이력](CHANGELOG.md) · [콘텐츠 운영 정책](EDITORIAL_P
 - DB 로그 기록 미흡 사항에 대한 개선 프로세스 수립 및 [MariaDB server_audit 구축](https://no-yeah.github.io/#article/audit)
 
 위 항목은 작성자가 확인한 업무 범위이며 인증 취득 또는 이중화 구축 완료를 의미하지 않습니다. MariaDB 감사 로그 사례는 원문과 작성자 확인을 대조하여 발행했습니다. 나머지 개별 기술 문서는 별도 검수 대상입니다.
+
+## AI-Assisted Portfolio Management
+
+본 포트폴리오는 Velog에 직접 작성한 기술 기록을 기반으로 운영하는 대외 공개용 기술 아카이브입니다. AI Agent를 활용하여 게시글 선별, 분류, 문서 재구성, 민감 정보 검토 및 버전 관리를 수행합니다. 기술적 정확성을 유지하기 위해 원문 대조 및 작성자 검수 절차를 운영하며, 불명확한 내용은 작성자 확인 후 반영합니다.
+
+[포트폴리오 운영 안내 및 기술 문의](https://no-yeah.github.io/#about)
