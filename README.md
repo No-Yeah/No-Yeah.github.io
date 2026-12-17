@@ -1,17 +1,24 @@
-# No-Yeah | 인프라 · 시스템 · 정보보안
+# No-Yeah | Engineering Portfolio
 
-안정적인 인프라, 안전한 시스템, 지속 가능한 운영을 지향합니다.
+**Infrastructure · System Operations · Security · Automation**
 
-[기술 포트폴리오 바로가기](https://no-yeah.github.io/)
+[기술 포트폴리오 바로가기](https://no-yeah.github.io/) · [Velog](https://velog.io/@mimic1995)
 
-## 주요 프로젝트
+## 주요 기술 사례
 
-| 프로젝트 | 설명 |
+| 분야 | 사례 |
 |---|---|
-| P2V 전환 | 물리 서버 10대 가상화 전환 |
+| 인프라 | [물리 서버 10대 P2V 전환](https://no-yeah.github.io/#article/p2v) |
+| 보안 | [Coraza WAF 및 로그 대시보드](https://no-yeah.github.io/#article/waf) |
+| 자동화 | [Ansible 중앙관리 WEB UI](https://no-yeah.github.io/#article/ansible) |
+| AI 활용 | [Proxmox 운영 리포트](https://no-yeah.github.io/#article/report) |
 
-## 포트폴리오 구성
+## Technical Archive
 
-인프라 · 시스템 운영 · 정보보안 · 기술 문서
+Projects · Operations · Lab · Insights
 
-> 구축하고, 운영하고, 안전하게 지킨다.
+Velog 기술 기록을 선별하고 실제 구현 범위에 맞춰 재작성한 기술 아카이브입니다.
+
+## Version
+
+v1.0.0 · [변경 이력](CHANGELOG.md) · [콘텐츠 운영 정책](EDITORIAL_POLICY.md)
