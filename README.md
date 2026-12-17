@@ -15,10 +15,10 @@
 
 ## Technical Archive
 
-Projects · Operations · Lab · Insights
+Projects | 설계 및 구축 · Operations | 운영 및 문제 해결 · Lab | 테스트 및 검증 · Insights | 기술 분석 및 동향
 
 Velog 기술 기록을 선별하고 실제 구현 범위에 맞춰 재작성한 기술 아카이브입니다.
 
 ## Version
 
-v1.0.0 · [변경 이력](CHANGELOG.md) · [콘텐츠 운영 정책](EDITORIAL_POLICY.md)
+v1.0.1 · [변경 이력](CHANGELOG.md) · [콘텐츠 운영 정책](EDITORIAL_POLICY.md)
