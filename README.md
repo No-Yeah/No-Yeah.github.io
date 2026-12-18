@@ -21,7 +21,7 @@ Velog 기술 기록을 선별하고 실제 구현 범위에 맞춰 재작성한 
 
 ## 버전 (Version)
 
-v1.4.0 · [변경 이력](CHANGELOG.md) · [콘텐츠 운영 정책](EDITORIAL_POLICY.md)
+v1.5.0 · [변경 이력](CHANGELOG.md) · [콘텐츠 운영 정책](EDITORIAL_POLICY.md)
 
 8개 공개 사례의 수행 범위를 작성자에게 확인했습니다. 원문 전체 대조 및 이미지 검수는 별도 진행 대상입니다.
 
@@ -48,3 +48,17 @@ v1.4.0 · [변경 이력](CHANGELOG.md) · [콘텐츠 운영 정책](EDITORIAL_P
 [기술별 경험](https://no-yeah.github.io/#matrix)
 
 가상화 기술: XenServer, Proxmox.
+
+## 추가 운영 및 검증 사례
+
+- [FortiGate SSL-VPN 및 OTP 인증 관리 웹](https://no-yeah.github.io/#article/vpn): 기존 인증과 신규 OTP 인증을 병행하며 시범 운영 및 모니터링 중입니다.
+- [RAID 백업 스토리지 서버 EOS 대응](https://no-yeah.github.io/#article/raid): 원격지 백업 스토리지의 OS를 CentOS 7에서 Rocky Linux 9로 교체했습니다.
+- [Windows Server 2022 보안 업데이트 장애 대응](https://no-yeah.github.io/#article/winupdate): 매니지드 고객사 서버의 KB5034439 업데이트 오류에 대응했습니다.
+- [IIS 웹 서버 유지보수 및 로그 관리](https://no-yeah.github.io/#article/iis): 매니지드 고객사 IIS 환경에서 로그 관리와 HTTPS 리다이렉션을 설정했습니다.
+- [FortiGate 방화벽 정책 조회 도구](https://no-yeah.github.io/#article/fwsearch): Ansible WEB UI에 방화벽 정책 조회 기능을 추가하고 있습니다.
+- [Tomcat 기반 Guacamole 원격접속 환경 검증](https://no-yeah.github.io/#article/guacamole): 운영 도입을 목적으로 원격접속 웹 환경을 구축해 테스트했습니다.
+- [Suricata 및 ntopng 네트워크 탐지 운영](https://no-yeah.github.io/#article/ids): 서비스 환경에 네트워크 탐지 및 모니터링을 적용했습니다.
+- [XenServer VM 복제 및 템플릿 관리](https://no-yeah.github.io/#article/xen): 실제 업무에서 VM 복제와 템플릿 관리를 수행했습니다.
+
+- MSSQL 설치·운영·백업·장애 대응, 전용 DB 접근제어 솔루션 운영, 정보보호 공시 직접 참여 (제품명 및 세부 범위 미기재).
+- Cisco ARP 조회, DCN 설정 백업·복원·복제, 라이선스 갱신 및 유지보수 업체 관리.
