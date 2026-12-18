@@ -21,7 +21,7 @@ Velog 기술 기록을 선별하고 실제 구현 범위에 맞춰 재작성한 
 
 ## 버전 (Version)
 
-v1.5.0 · [변경 이력](CHANGELOG.md) · [콘텐츠 운영 정책](EDITORIAL_POLICY.md)
+v1.5.1 · [변경 이력](CHANGELOG.md) · [콘텐츠 운영 정책](EDITORIAL_POLICY.md)
 
 8개 공개 사례의 수행 범위를 작성자에게 확인했습니다. 원문 전체 대조 및 이미지 검수는 별도 진행 대상입니다.
 
@@ -31,7 +31,7 @@ v1.5.0 · [변경 이력](CHANGELOG.md) · [콘텐츠 운영 정책](EDITORIAL_P
 - 명세서·전자세금계산서 관련 서버 업그레이드 및 이중화 계획 수립
 - DB 로그 기록 미흡 사항에 대한 개선 프로세스 수립 및 [MariaDB server_audit 구축](https://no-yeah.github.io/#article/audit)
 
-위 항목은 작성자가 확인한 업무 범위이며 인증 취득 또는 이중화 구축 완료를 의미하지 않습니다. MariaDB 감사 로그 사례는 원문과 작성자 확인을 대조하여 발행했습니다. 나머지 개별 기술 문서는 별도 검수 대상입니다.
+위 항목은 ISMS-P 대응 과정에서 수행한 인프라 및 보안 개선 업무입니다.
 
 ## AI Agent 기반 포트폴리오 운영 (AI-Assisted Portfolio Management)
 
