@@ -21,7 +21,7 @@ Velog 기술 기록을 선별하고 실제 구현 범위에 맞춰 재작성한 
 
 ## 버전 (Version)
 
-v1.5.2 · [변경 이력](CHANGELOG.md) · [콘텐츠 운영 정책](EDITORIAL_POLICY.md)
+v1.5.3 · [변경 이력](CHANGELOG.md) · [콘텐츠 운영 정책](EDITORIAL_POLICY.md)
 
 8개 공개 사례의 수행 범위를 작성자에게 확인했습니다. 원문 전체 대조 및 이미지 검수는 별도 진행 대상입니다.
 
